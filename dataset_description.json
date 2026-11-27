@@ -1,0 +1,24 @@
+{
+  "Name": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Nanyang Technological University Institutional Review Board (IRB-2021-603) and carried out in accordance with the declaration of Helsinki. All participants provided written informed consent prior to conducting the session. (pmc_html:PMC11542559 (doi:10.7717/peerj.18217 explicitly citing 10.17605/OSF.IO/TZPVK))"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/tzpvk/",
+    "https://doi.org/10.7717/peerj.18217"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/tzpvk/",
+      "DOI": "doi:10.17605/osf.io/tzpvk"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
