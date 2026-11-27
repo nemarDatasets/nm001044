@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/tzpvk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7717/peerj.18217",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001044",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001044",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "88.30 MB (241 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating how habitual physical activity relates to motor performance and prefrontal cortex activity during implicit motor learning. Prefrontal cortex hemodynamic activity was recorded with fNIRS while participants performed an implicit motor learning task, allowing motor performance and cortical activation to be compared with habitual physical activity levels. The data were originally released on the Open Science Framework (OSF; doi:10.17605/osf.io/tzpvk) and accompany an article in PeerJ (Tan et al., 2024; doi:10.7717/peerj.18217). Participants gave written informed consent under approval from the Nanyang Technological University Institutional Review Board (IRB-2021-603). Data are provided in SNIRF format with BIDS sidecar metadata.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "implicit motor learning"
+    },
+    {
+      "term": "motor learning"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "physical activity"
+    },
+    {
+      "term": "exercise"
+    },
+    {
+      "term": "motor performance"
+    }
+  ],
+  "source_hash": "b20adc4f4c90372ca35305cbc8dd9b130fa6d19caa0d9e51a1f095c4d462af22"
+}
