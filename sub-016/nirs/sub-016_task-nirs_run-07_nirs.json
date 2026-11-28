@@ -5,6 +5,7 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 35.1,
-  "RecordingType": "continuous",
-  "MiscChannelCount": 20
+  "RecordingType": "epoched",
+  "MiscChannelCount": 20,
+  "EpochLength": 35.1
 }

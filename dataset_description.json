@@ -1,9 +1,9 @@
 {
   "Name": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Fu-Miao Tan",
     "Wei-Peng Teo",
@@ -23,5 +23,15 @@
       "DOI": "doi:10.17605/osf.io/tzpvk"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "Homer block averages: \"the signal for each channel during the task condition was normalised to the preceding 5 s of the baseline (fixation) condition (hmrBlockAvg; trange = –5.0, 30.0)\" after motion correction, band-pass filtering (0.01-0.50 Hz) and modified Beer-Lambert conversion (doi:10.7717/peerj.18217)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }

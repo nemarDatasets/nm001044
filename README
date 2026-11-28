@@ -1,13 +1,26 @@
 # Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
+This is a DERIVATIVE dataset. It does not contain raw continuous fNIRS recordings. Each `*_nirs.snirf` file holds
+the block-averaged haemodynamic response of one participant for one block (Homer `*_HRF.txt` export from the upstream folder `fNRIS/Raw Homer Data`).
 
-## Source & Attribution
+The OSF record has no description. The associated paper (doi:10.7717/peerj.18217) gives the processing, ending with: "Lastly, the signal for each channel during the task condition was normalised to the preceding 5 s of the baseline (fixation) condition (hmrBlockAvg; trange = –5.0, 30.0)." Before that it lists motion correction, "a bandpass filter (hmrBandpassFilt; high-pass = 0.01, low-pass = 0.50)" and conversion "to concentration changes using the modified Beer-Lambert Law (hmrOD2Conc; ppf = 6.0, 6.0)".
 
-- **Source URL:** https://osf.io/tzpvk/
-- **Source DOI:** 10.17605/osf.io/tzpvk
-- **License:** CC-BY-4.0
+The source record offers only these processed responses; the raw continuous recordings are not part of it.
 
-## Ethics Approval
+## Contents
+- 24 participants, 240 files. Task labels (files): nirs (240).
+- Each file is one averaged response of 35.1 s sampled at 10 Hz: HbO, HbR and HbT concentration changes per source-detector channel (channels.tsv labels the unit M, mol/L; the source export does not state a unit and values are of order 1e-6).
+- Sidecars declare `RecordingType: epoched` with `EpochLength` equal to the length of the averaged response; the
+  events file marks the stimulus onset inside the averaged window as stored in the source.
 
-> The study was approved by the Nanyang Technological University Institutional Review Board (IRB-2021-603) and carried out in accordance with the declaration of Helsinki. All participants provided written informed consent prior to conducting the session. (pmc_html:PMC11542559 (doi:10.7717/peerj.18217 explicitly citing 10.17605/OSF.IO/TZPVK))
+## Conversion done for NEMAR
+Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling.
+
+## Source and licence
+- Source record: https://osf.io/tzpvk/ (doi:10.17605/osf.io/tzpvk), licence CC-BY-4.0.
+- Record creators: Fu-Miao Tan; Wei-Peng Teo; Jessie Siew Pin Leuk; Alicia Goodwill.
+- Associated paper(s): https://doi.org/10.7717/peerj.18217
+
+## Ethics
+The study was approved by the Nanyang Technological University Institutional Review Board (IRB-2021-603) and carried out in accordance with the declaration of Helsinki. All participants provided written informed consent prior to conducting the session. (pmc_html:PMC11542559 (doi:10.7717/peerj.18217 explicitly citing 10.17605/OSF.IO/TZPVK))
