@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset examining how habitual physical activity relates to motor performance and prefrontal cortex activity during implicit motor learning. The data were originally shared on OSF and accompany a PeerJ publication. The dataset is released under CC-BY-4.0.",
+  "description": "Derivative fNIRS dataset of block-averaged haemodynamic responses (HbO, HbR, HbT) from 24 participants recorded over the prefrontal cortex during an implicit motor learning task. It was collected to examine how habitual physical activity relates to motor performance and prefrontal activity. The data are Homer-processed block averages converted to SNIRF with BIDS sidecars, and raw continuous recordings are not included.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Fu-Miao Tan": {
@@ -28,18 +28,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "implicit motor learning"
-    },
-    {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
+      "term": "motor learning"
+    },
+    {
+      "term": "implicit learning"
+    },
+    {
       "term": "physical activity"
     },
     {
-      "term": "motor performance"
+      "term": "haemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -78,5 +81,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f23b347fb437434300c2c2e0b4fdecd8fbc0a309030af3e555c89dd49848f24d"
+  "methods_description": "Original processing used Homer: motion correction, band-pass filtering (0.01-0.50 Hz), and conversion to concentration changes with the modified Beer-Lambert law. Task-period signals were normalised to the preceding 5 s fixation baseline (hmrBlockAvg, trange -5 to 30 s). Responses are 35.1 s at 10 Hz per channel. NEMAR performed format conversion to SNIRF only.",
+  "source_hash": "88a02d35971b71abf14255d2036bfec03f2b541e740a1bbf4bc2b982d864db43"
 }
