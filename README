@@ -24,3 +24,8 @@ Format conversion only: the authors' processed export was written to SNIRF (proc
 
 ## Ethics
 The study was approved by the Nanyang Technological University Institutional Review Board (IRB-2021-603) and carried out in accordance with the declaration of Helsinki. All participants provided written informed consent prior to conducting the session. (pmc_html:PMC11542559 (doi:10.7717/peerj.18217 explicitly citing 10.17605/OSF.IO/TZPVK))
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. HbT is in a second data block of the same file (`/nirs/data2`) with the same time vector, because MNE-Python has no channel type for it and reads `/nirs/data1` only. No value was changed.
+- Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
+- All 240 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
