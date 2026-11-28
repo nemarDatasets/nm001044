@@ -1,9 +1,47 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset examining how habitual physical activity relates to motor performance and prefrontal cortex activity during implicit motor learning. The data were originally shared on OSF and accompany a PeerJ publication. The dataset is released under CC-BY-4.0.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Fu-Miao Tan": {
+      "orcid": "0009-0007-4399-418X"
+    },
+    "Wei-Peng Teo": {
+      "orcid": "0000-0003-3929-9778",
+      "affiliations": [
+        {
+          "name": "Physical Education and Sports Science Academic Group, National Institute of Education, Nanyang Technological University, Singapore, Singapore"
+        }
+      ]
+    },
+    "Jessie Siew Pin Leuk": {},
+    "Alicia Goodwill": {
+      "orcid": "0000-0003-2549-7327"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "implicit motor learning"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "physical activity"
+    },
+    {
+      "term": "motor performance"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/tzpvk",
@@ -26,14 +64,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "88.30 MB (241 files)"
   ],
@@ -43,32 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating how habitual physical activity relates to motor performance and prefrontal cortex activity during implicit motor learning. Prefrontal cortex hemodynamic activity was recorded with fNIRS while participants performed an implicit motor learning task, allowing motor performance and cortical activation to be compared with habitual physical activity levels. The data were originally released on the Open Science Framework (OSF; doi:10.17605/osf.io/tzpvk) and accompany an article in PeerJ (Tan et al., 2024; doi:10.7717/peerj.18217). Participants gave written informed consent under approval from the Nanyang Technological University Institutional Review Board (IRB-2021-603). Data are provided in SNIRF format with BIDS sidecar metadata.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "implicit motor learning"
-    },
-    {
-      "term": "motor learning"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "physical activity"
-    },
-    {
-      "term": "exercise"
-    },
-    {
-      "term": "motor performance"
-    }
-  ],
-  "source_hash": "b20adc4f4c90372ca35305cbc8dd9b130fa6d19caa0d9e51a1f095c4d462af22"
+  "source_hash": "f23b347fb437434300c2c2e0b4fdecd8fbc0a309030af3e555c89dd49848f24d"
 }
