@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of habitual physical activity on motor performance and prefrontal cortex activity during implicit motor learning",
-  "description": "Derivative fNIRS dataset of block-averaged haemodynamic responses (HbO, HbR, HbT) from 24 participants recorded over the prefrontal cortex during an implicit motor learning task. It was collected to examine how habitual physical activity relates to motor performance and prefrontal activity. The data are Homer-processed block averages converted to SNIRF with BIDS sidecars, and raw continuous recordings are not included.",
+  "description": "A derivative fNIRS dataset of block-averaged haemodynamic responses (HbO, HbR, HbT) from 24 participants, recorded over the prefrontal cortex during an implicit motor learning task. It accompanies a study of how habitual physical activity relates to motor performance and prefrontal activity. The data are Homer-processed block averages converted to SNIRF with BIDS sidecars. Raw continuous recordings are not included.",
+  "methods_description": "Signals were motion-corrected, band-pass filtered (0.01-0.50 Hz) and converted to concentration changes with the modified Beer-Lambert law in Homer. Each task-condition response was normalised to the preceding 5 s fixation baseline (hmrBlockAvg, trange -5 to 30 s). The averaged responses are 35.1 s long, sampled at 10 Hz, and were converted to SNIRF without further processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -81,6 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Original processing used Homer: motion correction, band-pass filtering (0.01-0.50 Hz), and conversion to concentration changes with the modified Beer-Lambert law. Task-period signals were normalised to the preceding 5 s fixation baseline (hmrBlockAvg, trange -5 to 30 s). Responses are 35.1 s at 10 Hz per channel. NEMAR performed format conversion to SNIRF only.",
-  "source_hash": "88a02d35971b71abf14255d2036bfec03f2b541e740a1bbf4bc2b982d864db43"
+  "source_hash": "7d199047724fc2c027ca36aa39a96091f6ea821fa66902048e01f520ba56b284"
 }
